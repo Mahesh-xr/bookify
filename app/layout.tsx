@@ -4,7 +4,7 @@ import { ClerkProvider } from "@clerk/nextjs";
 
 // import Navbar from "@/components/Navbar";
 import "./globals.css";
-import Navbar from "@/components/ui/Navbar";
+import Navbar from "@/components/Navbar";
 // import {Toaster} from "@/components/ui/sonner";
 
 const ibmPlexSerif = IBM_Plex_Serif({

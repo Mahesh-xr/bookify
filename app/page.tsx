@@ -1,12 +1,14 @@
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
+import HeroSection from "@/components/HeroSection"
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen flex-col items-center justify-between p-24">
-    <Button variant="outline">Hello world</Button>
-   </div>
-
-    
+    <main>
+      <HeroSection/>
+    </main>
   );
 }
+
+
+
