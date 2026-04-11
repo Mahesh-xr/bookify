@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
 import HeroSection from "@/components/HeroSection"
-import BookCard from "@/components/ui/BookCard";
+import BookCard from "@/components/BookCard";
 import { sampleBooks } from "@/lib/constants";
 export default function Home() {
   return (
